@@ -1,6 +1,9 @@
-FROM python:3.11-slim
+FROM python:3.11-alpine
 
 WORKDIR /app
+
+# Install minimal system dependencies
+RUN apk add --no-cache gcc musl-dev
 
 # Copy requirements first to leverage Docker cache
 COPY requirements.txt .
@@ -8,9 +11,6 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy the rest of the application
 COPY . .
-
-# Use pre-trained model (already in repo)
-# No training needed during deployment to save memory
 
 # Expose port for API
 EXPOSE 8080
