@@ -1,19 +1,29 @@
-FROM python:3.11-alpine
+FROM python:3.9-slim
 
 WORKDIR /app
 
-# Install minimal system dependencies
-RUN apk add --no-cache gcc musl-dev
+# Install system dependencies required by PyTorch and build tools
+RUN apt-get update && apt-get install -y \
+    build-essential \
+    && rm -rf /var/lib/apt/lists/*
 
 # Copy requirements first to leverage Docker cache
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Copy the rest of the application
+# Copy the entire project
 COPY . .
 
-# Expose port for API
-EXPOSE 8080
+# HuggingFace Spaces mandatory port
+EXPOSE 7860
 
-# Run the FastAPI server
+# Set environment variables
+ENV PORT=7860
+ENV PYTHONUNBUFFERED=1
+
+# Health check
+HEALTHCHECK --interval=30s --timeout=10s --start-period=40s --retries=3 \
+    CMD python -c "import requests; requests.get('http://localhost:7860/health')" || exit 1
+
+# Run the FastAPI server on HuggingFace Spaces port
 CMD ["python", "run_server.py"]

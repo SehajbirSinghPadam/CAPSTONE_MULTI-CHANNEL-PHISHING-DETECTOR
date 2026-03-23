@@ -5,6 +5,10 @@ Run this script from the project root:
 
 This ensures "models" and "backend" packages are importable even when running
 from root without modifying PYTHONPATH.
+
+For HuggingFace Spaces, set PORT=7860 (default).
+For local development, PORT defaults to 8080.
+For Render, PORT is set automatically via environment variables.
 """
 
 import os
@@ -18,7 +22,17 @@ if ROOT not in sys.path:
 import uvicorn
 
 if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 8080))
-    is_production = os.environ.get("RENDER") is not None  # Render sets RENDER env var
-    reload = not is_production
-    uvicorn.run("backend.app:app", host="0.0.0.0", port=port, reload=reload)
+    # Port configuration: HuggingFace Spaces (7860), Render (auto), Local (8080)
+    port = int(os.environ.get("PORT", 7860))
+    
+    # Detect environment
+    is_production = os.environ.get("RENDER") is not None or os.environ.get("SPACE_ID") is not None
+    reload = not is_production  # Disable reload in production
+    
+    uvicorn.run(
+        "backend.app:app",
+        host="0.0.0.0",
+        port=port,
+        reload=reload,
+        log_level="info"
+    )
