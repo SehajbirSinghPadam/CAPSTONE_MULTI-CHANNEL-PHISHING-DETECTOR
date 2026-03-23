@@ -20,284 +20,6 @@
       "harmless": 49,
       "undetected": 27,
       "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-4f45548b4cafa9c1de66a9aa7837e773882aee8e2dd4ac6ffb693f2fff9b91a1-132ef379/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "fusion_explanation": "Classifier output indicates Benign with 85.00% confidence. Independent detection checks reported 18/95 malicious findings. Supplementary web safety validation did not identify direct threat matches. Overall verdict: SUSPICIOUS.",
-    "timestamp": "2026-03-17T14:20:56.505810",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://aliegrolokalnie.pl-85434.cfd/oferta/nowy-apple-ipad-mini-7-generacji-a17-pro-128gb-gwiezdna-szaro%C5%9B%C4%87-wifi-cellular-48b3c8f0 SAFE",
-    "verdict": "SUSPICIOUS",
-    "confidence": 1.0,
-    "threat_score": 41,
-    "ai_result": {
-      "prediction": "Benign",
-      "probabilities": {
-        "Benign": 0.85,
-        "Phishing": 0.11250000000000002,
-        "Malware": 0.037500000000000006
-      },
-      "confidence": 0.85,
-      "mode": "heuristic"
-    },
-    "vt_result": {
-      "malicious": 18,
-      "suspicious": 1,
-      "harmless": 49,
-      "undetected": 27,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-4f45548b4cafa9c1de66a9aa7837e773882aee8e2dd4ac6ffb693f2fff9b91a1-132ef379/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "fusion_explanation": "Classifier output indicates Benign with 85.00% confidence. Independent detection checks reported 18/95 malicious findings. Supplementary web safety validation did not identify direct threat matches. Overall verdict: SUSPICIOUS.",
-    "timestamp": "2026-03-17T14:25:28.388211",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://aliegrolokalnie.pl-85434.cfd/oferta/nowy-apple-ipad-mini-7-generacji-a17-pro-128gb-gwiezdna-szaro%C5%9B%C4%87-wifi-cellular-48b3c8f0 SAFE SUSPICIOUS",
-    "verdict": "SUSPICIOUS",
-    "confidence": 1.0,
-    "threat_score": 41,
-    "ai_result": {
-      "prediction": "Benign",
-      "probabilities": {
-        "Benign": 0.85,
-        "Phishing": 0.11250000000000002,
-        "Malware": 0.037500000000000006
-      },
-      "confidence": 0.85,
-      "mode": "heuristic"
-    },
-    "vt_result": {
-      "malicious": 18,
-      "suspicious": 1,
-      "harmless": 49,
-      "undetected": 27,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-8c600e3a6df6372a6c6682cb87aac55a6bb3e77c5488765e4617faeca2fd92db-b69324b9/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": false,
-      "malicious": false,
-      "score": 0,
-      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//aliegrolokalnie.pl-85434.cfd/oferta/nowy-apple-ipad-mini-7-generacji-a17-pro-128gb-gwiezdna-szaro%25C5%259B%25C4%2587-wifi-cellular-48b3c8f0%20SAFE%20SUSPICIOUS%22"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Classifier output indicates Benign with 85.00% confidence. Independent detection checks reported 18/95 malicious findings. Supplementary web safety validation did not identify direct threat matches. Overall verdict: SUSPICIOUS.",
-    "timestamp": "2026-03-17T14:37:47.641894",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://aliegrolokalnie.pl-85434.cfd/oferta/nowy-apple-ipad-mini-7-generacji-a17-pro-128gb-gwiezdna-szaro%C5%9B%C4%87-wifi-cellular-48b3c8f0 SAFE",
-    "verdict": "SUSPICIOUS",
-    "confidence": 1.0,
-    "threat_score": 41,
-    "ai_result": {
-      "prediction": "Benign",
-      "probabilities": {
-        "Benign": 0.85,
-        "Phishing": 0.11250000000000002,
-        "Malware": 0.037500000000000006
-      },
-      "confidence": 0.85,
-      "mode": "heuristic"
-    },
-    "vt_result": {
-      "malicious": 17,
-      "suspicious": 1,
-      "harmless": 50,
-      "undetected": 27,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-4f45548b4cafa9c1de66a9aa7837e773882aee8e2dd4ac6ffb693f2fff9b91a1-582c612f/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": false,
-      "malicious": false,
-      "score": 0,
-      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//aliegrolokalnie.pl-85434.cfd/oferta/nowy-apple-ipad-mini-7-generacji-a17-pro-128gb-gwiezdna-szaro%25C5%259B%25C4%2587-wifi-cellular-48b3c8f0%20SAFE%22"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Classifier output indicates Benign with 85.00% confidence. Independent detection checks reported 17/95 malicious findings. Supplementary web safety validation did not identify direct threat matches. Overall verdict: SUSPICIOUS.",
-    "timestamp": "2026-03-17T14:48:08.443813",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://aliegrolokalnie.pl-85434.cfd/oferta/nowy-apple-ipad-mini-7-generacji-a17-pro-128gb-gwiezdna-szaro%C5%9B%C4%87-wifi-cellular-48b3c8f0 SAFE",
-    "verdict": "SUSPICIOUS",
-    "confidence": 1.0,
-    "threat_score": 41,
-    "ai_result": {
-      "prediction": "Benign",
-      "probabilities": {
-        "Benign": 0.85,
-        "Phishing": 0.11250000000000002,
-        "Malware": 0.037500000000000006
-      },
-      "confidence": 0.85,
-      "mode": "heuristic"
-    },
-    "vt_result": {
-      "malicious": 18,
-      "suspicious": 1,
-      "harmless": 49,
-      "undetected": 27,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-4f45548b4cafa9c1de66a9aa7837e773882aee8e2dd4ac6ffb693f2fff9b91a1-62d445d1/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": false,
-      "malicious": false,
-      "score": 0,
-      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//aliegrolokalnie.pl-85434.cfd/oferta/nowy-apple-ipad-mini-7-generacji-a17-pro-128gb-gwiezdna-szaro%25C5%259B%25C4%2587-wifi-cellular-48b3c8f0%20SAFE%22"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Classifier output indicates Benign with 85.00% confidence. Independent detection checks reported 18/95 malicious findings. Supplementary web safety validation did not identify direct threat matches. Overall verdict: SUSPICIOUS.",
-    "timestamp": "2026-03-17T15:07:22.944356",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://aliegrolokalnie.pl-85434.cfd/oferta/nowy-apple-ipad-mini-7-generacji-a17-pro-128gb-gwiezdna-szaro%C5%9B%C4%87-wifi-cellular-48b3c8f0 SAFE",
-    "verdict": "SUSPICIOUS",
-    "confidence": 1.0,
-    "threat_score": 41,
-    "ai_result": {
-      "prediction": "Benign",
-      "probabilities": {
-        "Benign": 0.85,
-        "Phishing": 0.11250000000000002,
-        "Malware": 0.037500000000000006
-      },
-      "confidence": 0.85,
-      "mode": "heuristic"
-    },
-    "vt_result": {
-      "malicious": 18,
-      "suspicious": 1,
-      "harmless": 49,
-      "undetected": 27,
-      "total_engines": 95,
-      "scan_url": "https://www.virustotal.com/gui/url/u-4f45548b4cafa9c1de66a9aa7837e773882aee8e2dd4ac6ffb693f2fff9b91a1-62d445d1/detection",
-      "threat_names": []
-    },
-    "gsb_result": {
-      "is_safe": true,
-      "threat_types": [],
-      "platform_types": []
-    },
-    "phishtank_result": {
-      "status": "unavailable",
-      "in_database": false,
-      "is_phish": false,
-      "verified": false,
-      "error": "Client error '403 Forbidden' for url 'https://checkurl.phishtank.com/checkurl/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    "urlscan_result": {
-      "status": "ok",
-      "found": false,
-      "malicious": false,
-      "score": 0,
-      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//aliegrolokalnie.pl-85434.cfd/oferta/nowy-apple-ipad-mini-7-generacji-a17-pro-128gb-gwiezdna-szaro%25C5%259B%25C4%2587-wifi-cellular-48b3c8f0%20SAFE%22"
-    },
-    "checkphish_result": {
-      "status": "not_configured",
-      "malicious": false,
-      "score": 0,
-      "message": "Set CHECKPHISH_API_KEY to enable this module"
-    },
-    "fusion_explanation": "Classifier output indicates Benign with 85.00% confidence. Independent detection checks reported 18/95 malicious findings. Supplementary web safety validation did not identify direct threat matches. Overall verdict: SUSPICIOUS.",
-    "timestamp": "2026-03-17T15:08:07.806732",
-    "scan_type": "url"
-  },
-  {
-    "url": "https://aliegrolokalnie.pl-85434.cfd/oferta/nowy-apple-ipad-mini-7-generacji-a17-pro-128gb-gwiezdna-szaro%C5%9B%C4%87-wifi-cellular-48b3c8f0 SAFE",
-    "verdict": "SUSPICIOUS",
-    "confidence": 1.0,
-    "threat_score": 41,
-    "ai_result": {
-      "prediction": "Benign",
-      "probabilities": {
-        "Benign": 0.85,
-        "Phishing": 0.11250000000000002,
-        "Malware": 0.037500000000000006
-      },
-      "confidence": 0.85,
-      "mode": "heuristic"
-    },
-    "vt_result": {
-      "malicious": 18,
-      "suspicious": 1,
-      "harmless": 49,
-      "undetected": 27,
-      "total_engines": 95,
       "scan_url": "https://www.virustotal.com/gui/url/u-4f45548b4cafa9c1de66a9aa7837e773882aee8e2dd4ac6ffb693f2fff9b91a1-62d445d1/detection",
       "threat_names": []
     },
@@ -2757,6 +2479,325 @@
     },
     "fusion_explanation": "Weighted analysis indicates low-to-moderate risk. ML: 36.0% benign, 30.0% phishing. Signals: 0/95.",
     "timestamp": "2026-03-20T19:07:42.303081",
+    "explanation": null,
+    "scan_type": "url"
+  },
+  {
+    "url": "https://example.com",
+    "verdict": "LOW RISK",
+    "confidence": 0.5,
+    "threat_score": 23,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.35533198714256287,
+        "Phishing": 0.30883172154426575,
+        "Malware": 0.335836261510849
+      },
+      "confidence": 0.35533198714256287,
+      "mode": "model",
+      "is_trusted_domain": false,
+      "attention_weights": []
+    },
+    "vt_result": {
+      "status": "timeout",
+      "error": "API timeout after 3s"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "ok",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "phish_id": null,
+      "submitted_at": null,
+      "mode": "OFFLINE_CSV"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d1a25-66bf-7622-b700-731e38409a57/"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Weighted analysis indicates low-to-moderate risk. ML: 35.5% benign, 30.9% phishing. Signals: 0/95.",
+    "timestamp": "2026-03-23T10:38:03.593245",
+    "explanation": null,
+    "scan_type": "url"
+  },
+  {
+    "url": "http://allegrolokalnie.926803751094817.click",
+    "verdict": "LOW RISK",
+    "confidence": 0.5,
+    "threat_score": 23,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.35842159390449524,
+        "Phishing": 0.30617615580558777,
+        "Malware": 0.3354021906852722
+      },
+      "confidence": 0.35842159390449524,
+      "mode": "model",
+      "is_trusted_domain": false,
+      "attention_weights": []
+    },
+    "vt_result": {
+      "status": "timeout",
+      "error": "API timeout after 3s"
+    },
+    "gsb_result": {
+      "is_safe": false,
+      "threat_types": [
+        "SOCIAL_ENGINEERING"
+      ],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "ok",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "phish_id": null,
+      "submitted_at": null,
+      "mode": "OFFLINE_CSV"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22http%3A//allegrolokalnie.926803751094817.click%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Weighted analysis indicates low-to-moderate risk. ML: 35.8% benign, 30.6% phishing. Signals: 0/95.",
+    "timestamp": "2026-03-23T14:10:59.747475",
+    "explanation": null,
+    "scan_type": "url"
+  },
+  {
+    "url": "https://rawgmv.com/download/file/bvfjqzlzur",
+    "verdict": "LOW RISK",
+    "confidence": 0.5,
+    "threat_score": 23,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.35883277654647827,
+        "Phishing": 0.2999047040939331,
+        "Malware": 0.341262549161911
+      },
+      "confidence": 0.35883277654647827,
+      "mode": "model",
+      "is_trusted_domain": false,
+      "attention_weights": []
+    },
+    "vt_result": {
+      "status": "timeout",
+      "error": "API timeout after 3s"
+    },
+    "gsb_result": {
+      "status": "timeout",
+      "error": "API timeout after 3s"
+    },
+    "phishtank_result": {
+      "status": "ok",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "phish_id": null,
+      "submitted_at": null,
+      "mode": "OFFLINE_CSV"
+    },
+    "urlscan_result": {
+      "status": "timeout",
+      "error": "API timeout after 3s"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Weighted analysis indicates low-to-moderate risk. ML: 35.9% benign, 30.0% phishing. Signals: 0/95.",
+    "timestamp": "2026-03-23T14:11:44.365957",
+    "explanation": null,
+    "scan_type": "url"
+  },
+  {
+    "url": "https://allegrolokalnie.pl8724rezerwacja6859.sbs/oferta/Nowy-DJI-Mini-4-Pro-Fly-More-Combo-Gwarancja/601703670",
+    "verdict": "LOW RISK",
+    "confidence": 0.5,
+    "threat_score": 23,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.359203964471817,
+        "Phishing": 0.30345889925956726,
+        "Malware": 0.33733710646629333
+      },
+      "confidence": 0.359203964471817,
+      "mode": "model",
+      "is_trusted_domain": false,
+      "attention_weights": []
+    },
+    "vt_result": {
+      "status": "timeout",
+      "error": "API timeout after 3s"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "ok",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "phish_id": null,
+      "submitted_at": null,
+      "mode": "OFFLINE_CSV"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": true,
+      "malicious": false,
+      "score": 0,
+      "categories": [],
+      "report_url": "https://urlscan.io/api/v1/result/019d1add-bf4a-730e-881e-7c697b94f94e/"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Weighted analysis indicates low-to-moderate risk. ML: 35.9% benign, 30.3% phishing. Signals: 0/95.",
+    "timestamp": "2026-03-23T14:12:18.277100",
+    "explanation": null,
+    "scan_type": "url"
+  },
+  {
+    "url": "https://www.subhalo.cfd/",
+    "verdict": "LOW RISK",
+    "confidence": 0.5,
+    "threat_score": 23,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.35881415009498596,
+        "Phishing": 0.3064151704311371,
+        "Malware": 0.33477064967155457
+      },
+      "confidence": 0.35881415009498596,
+      "mode": "model",
+      "is_trusted_domain": false,
+      "attention_weights": []
+    },
+    "vt_result": {
+      "status": "timeout",
+      "error": "API timeout after 3s"
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "ok",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "phish_id": null,
+      "submitted_at": null,
+      "mode": "OFFLINE_CSV"
+    },
+    "urlscan_result": {
+      "status": "ok",
+      "found": false,
+      "malicious": false,
+      "score": 0,
+      "report_url": "https://urlscan.io/search/#page.url%3A%22https%3A//www.subhalo.cfd/%22"
+    },
+    "checkphish_result": {
+      "status": "not_configured",
+      "malicious": false,
+      "score": 0,
+      "message": "Set CHECKPHISH_API_KEY to enable this module"
+    },
+    "fusion_explanation": "Weighted analysis indicates low-to-moderate risk. ML: 35.9% benign, 30.6% phishing. Signals: 0/95.",
+    "timestamp": "2026-03-23T14:14:49.548625",
+    "explanation": null,
+    "scan_type": "url"
+  },
+  {
+    "url": "https://google.com",
+    "verdict": "SAFE",
+    "confidence": 0.99,
+    "threat_score": 5,
+    "ai_result": {
+      "prediction": "Benign",
+      "probabilities": {
+        "Benign": 0.99,
+        "Phishing": 0.005,
+        "Malware": 0.005
+      },
+      "confidence": 0.99,
+      "mode": "whitelist",
+      "whitelist_match": true,
+      "is_trusted_domain": true
+    },
+    "vt_result": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 0,
+      "total_engines": 0
+    },
+    "gsb_result": {
+      "is_safe": true,
+      "threat_types": [],
+      "platform_types": []
+    },
+    "phishtank_result": {
+      "status": "ok",
+      "in_database": false,
+      "is_phish": false,
+      "verified": false,
+      "phish_id": null,
+      "submitted_at": null,
+      "mode": "OFFLINE_CSV"
+    },
+    "urlscan_result": {
+      "status": "skipped",
+      "found": false,
+      "malicious": false,
+      "score": 0
+    },
+    "checkphish_result": {
+      "status": "skipped",
+      "malicious": false,
+      "score": 0
+    },
+    "fusion_explanation": "Domain is on verified trusted list. No threat detected.",
+    "timestamp": "2026-03-23T14:23:08.619700",
     "explanation": null,
     "scan_type": "url"
   }
